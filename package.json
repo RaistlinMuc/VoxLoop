@@ -1,0 +1,58 @@
+{
+  "name": "voxloop",
+  "version": "0.1.0",
+  "description": "The agent-in-the-loop voxel studio: declarative voxel models, automated quality gates (connectivity, watertightness), headless renders — agent builds, machine validates, human curates.",
+  "type": "module",
+  "license": "MIT",
+  "author": "RaistlinMuc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaistlinMuc/VoxLoop.git"
+  },
+  "keywords": [
+    "voxel",
+    "agent",
+    "llm",
+    "procedural",
+    "game-dev",
+    "modeling",
+    "threejs",
+    "headless",
+    "validation"
+  ],
+  "exports": {
+    ".": "./dist/index.js",
+    "./helpers": "./dist/helpers.js",
+    "./palette.json": "./src/palette.json"
+  },
+  "files": [
+    "dist",
+    "src/palette.json",
+    "docs"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx test/smoke.ts",
+    "render": "tsx tools/render.mts",
+    "turntable": "tsx tools/turntable.mts",
+    "debug": "tsx tools/debug.mts",
+    "viewer": "tsx tools/serve-viewer.mts"
+  },
+  "dependencies": {
+    "three": "^0.166.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/pngjs": "^6.0.5",
+    "@types/three": "^0.166.0",
+    "omggif": "^1.0.10",
+    "pngjs": "^7.0.0",
+    "puppeteer-core": "^23.0.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

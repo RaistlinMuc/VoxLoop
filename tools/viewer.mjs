@@ -104,8 +104,8 @@ info.unshift(model.problems?.length ? `Validator: ${model.problems.length} probl
 
 const dist = params.get('dist') && params.get('dist') !== 'auto'
   ? Number(params.get('dist'))
-  : sizeMax * 2.1;
-const cy = Math.max(3, sizeMax * 0.45);
+  : sizeMax * 1.35;
+const cy = Math.max(2, model.sy * vs * 0.45);
 
 function renderFrame(time = 0) {
   const azNow = spin ? az + time * 0.0005 : az;

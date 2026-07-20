@@ -29,6 +29,8 @@ export const VOX = {
   BANNER: 23,
   PORT: 24,
   HULL_DARK: 25,
+  ROOF_DARK: 26,
+  LANTERN: 27,
 } as const;
 
 export type VoxMaterial = (typeof VOX)[keyof typeof VOX];
